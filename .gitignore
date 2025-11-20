@@ -1,0 +1,21 @@
+# Compiled class files
+bin/
+*.class
+
+# Data files (auto-generated)
+data/*.dat
+
+# IDE specific files
+.idea/
+.vscode/
+*.iml
+.classpath
+.project
+.settings/
+
+# OS specific files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

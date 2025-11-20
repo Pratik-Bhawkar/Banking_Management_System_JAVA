@@ -1,0 +1,10 @@
+# Data Directory
+
+This directory stores persistent data for the Banking Management System.
+
+Files:
+- `customers.dat`: Serialized customer records
+- `accounts.dat`: Serialized account records
+- `transactions.dat`: Serialized transaction history
+
+**Note**: These files are auto-generated on first run. Do not manually edit.
